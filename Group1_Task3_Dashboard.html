@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mega Supermart Task 3 — Group 1 Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#1f2937}
+header{background:#17324d;color:white;padding:24px 5vw}
+main{max-width:1200px;margin:24px auto;padding:0 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.card{background:white;border-radius:10px;padding:18px;box-shadow:0 1px 5px #0001}
+.kpi{font-size:27px;font-weight:700;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:16px;margin-top:16px}
+img{width:100%;height:auto;display:block}
+small,.note{color:#596579;line-height:1.5}
+h2{font-size:19px;margin-top:0}
+table{border-collapse:collapse;width:100%;background:white}
+td,th{padding:9px;border-bottom:1px solid #e5e7eb;text-align:right}
+td:first-child,th:first-child{text-align:left}
+footer{margin:24px 0;color:#596579;font-size:13px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>Mega Supermart — Task 3 Dashboard</h1>
+<p>Group 1 | ST03 Red Deer and ST04 Vancouver | 2024 vs 2025</p>
+</header>
+<main>
+<section class="kpis">
+<div class="card"><small>Group 2025 net sales</small><div class="kpi">$74.15m</div><b>+11.08%</b> year-on-year</div>
+<div class="card"><small>Group 2025 observed visitors</small><div class="kpi">702,952</div><b>+6.86%</b> year-on-year</div>
+<div class="card"><small>Group purchase conversion</small><div class="kpi">36.63%</div><b>+0.42 pp</b> vs 2024</div>
+<div class="card"><small>Daily footfall–sales relationship</small><div class="kpi">0.953</div><b>Highest Spearman ρ</b> (ST04, 2025)</div>
+</section>
+<section class="grid">
+<div class="card"><h2>1. Monthly net sales trend</h2><img src="g1_monthly.png" alt="Monthly net sales trend by store and year"><p class="note">Monthly net sales in CAD millions. Both stores recorded higher sales in every month of 2025 than the corresponding month in 2024.</p></div>
+<div class="card"><h2>2. Store performance comparison</h2><img src="g1_performance.png" alt="Sales and visitor totals by store and year"><p class="note">Net sales increased 10.01% at ST03 and 11.42% at ST04. Footfall increased 6.14% and 7.13% respectively.</p></div>
+<div class="card"><h2>3. Matched purchase conversion</h2><img src="g1_conversion.png" alt="Purchase conversion by store and year"><p class="note">Conversion improved from 32.24% to 32.59% at ST03 and from 37.72% to 38.16% at ST04. Group conversion is calculated from summed purchases divided by summed visitors.</p></div>
+<div class="card"><h2>4. Daily footfall versus net sales</h2><img src="g1_scatter.png" alt="Daily footfall versus net sales scatter plots"><p class="note">Spearman correlations: ST03 0.820 (2024) and 0.897 (2025); ST04 0.940 (2024) and 0.953 (2025). Each point represents one store-day with all 12 visitor hours available.</p></div>
+</section>
+<section class="card" style="margin-top:16px">
+<h2>Performance summary</h2>
+<table>
+<thead><tr><th>Measure</th><th>ST03 Red Deer</th><th>ST04 Vancouver</th><th>Group 1</th></tr></thead>
+<tbody>
+<tr><td>Net sales change</td><td>+10.01%</td><td>+11.42%</td><td>+11.08%</td></tr>
+<tr><td>Footfall change</td><td>+6.14%</td><td>+7.13%</td><td>+6.86%</td></tr>
+<tr><td>Conversion 2024</td><td>32.24%</td><td>37.72%</td><td>36.22%</td></tr>
+<tr><td>Conversion 2025</td><td>32.59%</td><td>38.16%</td><td>36.63%</td></tr>
+<tr><td>Conversion change</td><td>+0.35 pp</td><td>+0.43 pp</td><td>+0.42 pp</td></tr>
+<tr><td>Mean daily sales 2024</td><td>$43,607</td><td>$138,764</td><td>$182,371</td></tr>
+<tr><td>Mean daily sales 2025</td><td>$48,102</td><td>$155,037</td><td>$203,139</td></tr>
+<tr><td>Visitors per observed store-hour 2024</td><td>41.21</td><td>108.57</td><td>74.89</td></tr>
+<tr><td>Visitors per observed store-hour 2025</td><td>43.86</td><td>116.63</td><td>80.25</td></tr>
+</tbody></table>
+<p class="note"><b>Coverage:</b> 100% for both stores and both years (4,392 expected store-hours per store in 2024; 4,380 in 2025). Sales are nominal CAD excluding tax. 2024 contains 366 days and 2025 contains 365 days.</p>
+</section>
+<footer>Source: supplied Group 1 CSV files and Task 3 learner brief. Correlation describes association, not causation. This dashboard is a static summary; the detailed workbook contains the underlying daily observations and calculation tables.</footer>
+</main>
+</body></html>
