@@ -4,105 +4,128 @@
 
 ## Project Overview
 
-This project investigates changes in store performance between 2024 and 2025 and examines the relationship between daily customer footfall and net sales across two allocated Mega Supermart stores.
+This project evaluates store performance across 2024–2025 and investigates the relationship between daily customer footfall and net sales at two allocated Mega Supermart stores.
 
-The analysis combines historical sales transactions, sales line items and store footfall data to produce comparable performance measures, investigate daily sales patterns and support evidence-based management decisions.
+Combining historical sales transactions, sales line items and store footfall data, the analysis develops comparable performance measures, examines sales trends and translates analytical findings into actionable management insights.
 
-**Allocated Stores:**
-- ST03 – Red Deer
-- ST04 – Vancouver
+**Allocated Stores**
+
+- **ST03 – Red Deer**
+- **ST04 – Vancouver**
 
 **Combined source transaction volume:** 508,688 records across both years.
 
 ## Business Questions
 
-### 1. How did store performance change from 2024 to 2025?
+### 1. How did store performance change between 2024 and 2025?
 
-Compared store-level and group-level performance using:
+Evaluated store-level and group-level performance through:
 
-- Net sales (CAD) and year-on-year percentage change.
-- Observed customer footfall and coverage.
-- Purchase conversion and percentage-point changes.
-- Monthly sales trends.
+- Net sales (CAD) and year-on-year growth.
+- Observed customer footfall and data coverage.
+- Purchase conversion and percentage-point movements.
+- Monthly sales trends and seasonality.
 - Mean daily sales and visitors per observed store-hour.
 
-### 2. Do busier days tend to generate higher sales?
+### 2. Do higher-footfall days generate higher net sales?
 
-Investigated the relationship between daily footfall and net sales separately for each store and year.
+Investigated the relationship between daily customer traffic and net sales, separately for each store and year.
 
-- Used one store-date combination as each observation.
-- Prioritised days with all 12 opening-hour visitor counts available.
-- Used correlation analysis to assess the direction and strength of the relationship.
+- Used individual store-date combinations as analytical observations.
+- Prioritised days with complete 12-hour visitor coverage.
+- Applied correlation analysis to assess the direction and strength of the relationship.
 - Examined unusual observations and potential outlier sensitivity.
-- Presented findings using store/year-specific scatter plots.
+- Compared store-specific and year-specific scatter plots.
 
 ## Analytical Methodology
 
-**Data preparation**
+### Data Preparation & Validation
+
 - Combined equivalent 2024 and 2025 source tables.
-- Preserved source-year information.
-- Validated transaction and line-item identifiers.
+- Preserved source-year identifiers.
+- Validated transaction and sales line-item identifiers.
 - Reviewed missing values, duplicate records and unmatched references.
-- Documented data-quality decisions and exclusions.
+- Documented data-quality decisions, exclusions and coverage limitations.
 
-**Sales calculations**
+### Sales Calculations
 
-Net Sales (CAD) = Σ (Quantity × UnitPriceCAD − DiscountAmountCAD)
+**Net Sales (CAD)**
 
-Purchases = Distinct sale TransactionIDs, excluding returns.
+Sum of quantity multiplied by unit price in CAD, less discount amounts.
 
-**Purchase conversion**
+**Purchases**
 
-Purchase Conversion (%) = Matched Purchases ÷ Matched Visitors × 100
+Distinct sale TransactionIDs, excluding returns.
 
-Sales and footfall were summarised independently before joining to avoid duplicated visitor counts.
+**Purchase Conversion (%)**
 
-**Statistical analysis**
+Matched Purchases ÷ Matched Visitors × 100
 
-Correlation was calculated separately for each allocated store and year, using a justified Pearson or Spearman method based on the observed relationship and outlier sensitivity.
+Sales and footfall were independently aggregated before joining to prevent duplicated visitor counts.
 
-No causal relationship is inferred from correlation.
+### Statistical Analysis
+
+- Calculated store-specific and year-specific correlations.
+- Used Pearson or Spearman correlation as appropriate to the observed relationship and outlier sensitivity.
+- Examined the consistency of footfall-sales relationships across stores and years.
+- Interpreted correlation as statistical association, not evidence of causation.
 
 ## Technology & Tools
 
-SQL | Python | Data Analytics | Statistical Correlation | Data Visualisation | HTML Dashboard | Excel
-
-*Retain only the technologies actually used and demonstrable in the submitted analysis.*
+**SQL | Python | Excel | Statistical Analysis | Data Validation | Data Visualisation | HTML Dashboard**
 
 ## Project Deliverables
 
-| Folder | Contents |
-|---|---|
-| 01_Management_Briefing | Management presentation and recommendations |
-| 02_Analysis | Reproducible data preparation and analytical work |
-| 03_Dashboard | Interactive HTML dashboard |
-| 04_Results | Exported analytical result tables |
-| 05_Documentation | Data-quality log and reproduction instructions |
+| Deliverable | File | Description |
+|---|---|---|
+| Interactive Dashboard | [HTML Dashboard](03_Dashboard/Group1_Task3_Dashboard.html) | Interactive store performance visualisation |
+| Dashboard Report | [PDF Dashboard](03_Dashboard/Group1_Task3_Dashboard.pdf) | Presentation-ready dashboard |
+| Analytical Workbook | [Excel Analysis](Group1_Task3_Analysis.xlsx) | Supporting analytical calculations and results |
+| Management Report | [Management Briefing](Group1_Task3_Management_Briefing.pdf) | Executive findings and management recommendations |
 
-## Management Recommendations
+**Dashboard assets:** Four supporting analytical charts are maintained in `03_Dashboard/assets/`.
 
-The analysis supports practical management decisions through:
+## Key Management Insights
 
-1. Identifying stores and periods requiring further performance review.
-2. Understanding the relationship between customer traffic and sales.
-3. Improving store-level monitoring through consistent sales, footfall and conversion measures.
+The analysis provides an evidence base for management to:
 
-Recommendations should be prioritised using the verified findings, with an accountable owner, review period and measurable success indicator.
+1. **Monitor store performance:** Identify differences in sales growth, customer traffic and purchase conversion across stores and reporting periods.
+2. **Understand traffic-to-sales relationships:** Assess how daily customer footfall aligns with sales performance and identify periods requiring further investigation.
+3. **Improve operational monitoring:** Establish consistent store-level measures for sales, visitor traffic, conversion and operating-hour performance.
+4. **Support evidence-based decisions:** Use comparable KPIs and validated analytical results to guide further operational review.
 
-## Data & Limitations
+Specific actions should be prioritised according to verified findings, with defined ownership, review periods and measurable performance indicators.
 
-- Historical nominal sales are reported in CAD, excluding sales tax.
-- Returns and discounts are retained in net sales calculations.
+## Data & Analytical Limitations
+
+- Historical sales are reported in nominal CAD, excluding sales tax.
+- Returns and discounts are reflected in net sales calculations.
 - Missing footfall observations are not treated as zero.
-- Incomplete footfall coverage is explicitly identified.
+- Incomplete visitor coverage is explicitly identified.
 - Daily comparisons account for differences in observed operating periods.
 - Correlation indicates association, not causation.
+- Findings are limited to the two allocated stores and the 2024–2025 observation period.
 
-The original source data is not redistributed in this public portfolio repository.
+Original source datasets are not redistributed in this public portfolio repository.
 
-## Project Scope
+## Project Scope & Skills Demonstrated
 
-This is a retail business intelligence and management analytics project demonstrating data preparation, validation, year-on-year performance comparison, statistical investigation, dashboard development and business communication.
+This project demonstrates an end-to-end retail business intelligence workflow, covering:
 
-**Author's contribution:** To be documented separately in the official course submission.
+- Data preparation and SQL-based analysis.
+- Data quality assessment and validation.
+- Retail KPI development and performance measurement.
+- Year-on-year and monthly trend analysis.
+- Footfall and sales correlation analysis.
+- Analytical visualisation and dashboard development.
+- Management reporting and business communication.
+
+**Author's Contribution:** Individual responsibilities and contributions are documented separately in the official course submission.
+
+---
+
+**Project:** Mega Supermart – Task 3  
+**Analysis Period:** 2024–2025  
+**Business Domain:** Retail Business Intelligence  
+**Stores:** ST03 Red Deer | ST04 Vancouver
 
