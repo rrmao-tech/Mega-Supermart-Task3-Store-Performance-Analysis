@@ -37,7 +37,7 @@ This work represents my individual contribution within the RDAMP Group 1 project
 | Group 1 KPI | 2024 | 2025 | Change |
 |---|---:|---:|---:|
 | Net Sales | CAD 66.75M | CAD 74.15M | +11.08% |
-| Customer Visits only | 657,834 | 702,952 | +6.86% |
+| Customer Footfall | 657,834 | 702,952 | +6.86% |
 | Purchase Conversion | 36.22% | 36.63% | +0.42 pp |
 | Mean Daily Net Sales | CAD 182,371 | CAD 203,139 | +11.39% |
 
