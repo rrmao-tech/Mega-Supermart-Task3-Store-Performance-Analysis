@@ -20,9 +20,11 @@ An end-to-end retail analytics project evaluating sales performance, customer fo
 
 ## 2. My Role & Technology
 
-**Independently completed by me under the RDAMP Group 1 allocation.**
+**My Contribution**
 
-I completed the end-to-end project, including data preparation, SQL analysis, financial calculations, statistical testing, Excel analysis, dashboard development and management reporting.
+I independently completed the analytical work for Group 1's allocated stores (ST03 – Red Deer and ST04 – Vancouver), including data preparation, SQL analysis, financial calculations, statistical testing, Excel analysis, dashboard development and management reporting.
+
+The project reflects my individual contribution within the Group 1 allocation.
 
 **Technology:** SQL | Python | Excel | Statistical Analysis | HTML Dashboard
 
