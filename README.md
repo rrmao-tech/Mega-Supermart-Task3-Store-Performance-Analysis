@@ -22,9 +22,9 @@ An end-to-end retail analytics project evaluating sales performance, customer fo
 
 **My Contribution**
 
-I independently completed the analytical work for Group 1's allocated stores (ST03 – Red Deer and ST04 – Vancouver), including data preparation, SQL analysis, financial calculations, statistical testing, Excel analysis, dashboard development and management reporting.
+I independently completed the analytical work for Group 1's allocated stores (ST03 – Red Deer and ST04 – Vancouver), covering data preparation, SQL analysis, financial calculations, statistical testing, Excel analysis, dashboard development and management reporting.
 
-The project reflects my individual contribution within the Group 1 allocation.
+This work represents my individual contribution within the RDAMP Group 1 project.
 
 **Technology:** SQL | Python | Excel | Statistical Analysis | HTML Dashboard
 
@@ -37,7 +37,7 @@ The project reflects my individual contribution within the Group 1 allocation.
 | Group 1 KPI | 2024 | 2025 | Change |
 |---|---:|---:|---:|
 | Net Sales | CAD 66.75M | CAD 74.15M | +11.08% |
-| Customer Footfall | 657,834 | 702,952 | +6.86% |
+| Customer Visits only | 657,834 | 702,952 | +6.86% |
 | Purchase Conversion | 36.22% | 36.63% | +0.42 pp |
 | Mean Daily Net Sales | CAD 182,371 | CAD 203,139 | +11.39% |
 
@@ -118,7 +118,7 @@ Retail Business Intelligence · Financial Analysis · SQL · Python · Data Vali
 
 **Project Repository:** [Mega Supermart – Task 3](https://github.com/rrmao-tech/Mega-Supermart-Task3-Store-Performance-Analysis)
 
-*An independently completed retail analytics project demonstrating end-to-end analytical capability, financial insight and evidence-based management decision support.*
+*An individual analytical contribution within RDAMP Group 1, demonstrating end-to-end retail analytics, financial insight and evidence-based management decision support.*
 
 
 
