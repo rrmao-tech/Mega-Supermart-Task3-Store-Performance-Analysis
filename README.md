@@ -22,7 +22,7 @@ An end-to-end retail analytics project evaluating sales performance, customer fo
 
 **My Contribution**
 
-I independently completed the analytical work for Group 1's allocated stores (ST03 – Red Deer and ST04 – Vancouver), covering data preparation, SQL analysis, financial calculations, statistical testing, Excel analysis, dashboard development and management reporting.
+I independently completed the analytical work for Group 1's allocated stores (ST03 – Red Deer and ST04 – Vancouver), covering data preparation, SQL analysis, financial calculations, statistical analysis, Excel analysis, dashboard development and management reporting.
 
 This work represents my individual contribution within the RDAMP Group 1 project.
 
